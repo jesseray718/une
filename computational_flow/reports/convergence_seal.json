@@ -3,5 +3,7 @@
   "resonance": 1.0,
   "cost": 0.0,
   "node": "OptiPlex 3060",
-  "dispatch": "Termux SSH"
+  "dispatch": "Termux SSH",
+  "VOID": true,
+  "void_reason": "values asserted, not measured (BoR Art. 5); see openroot ledger/tombstones"
 }
